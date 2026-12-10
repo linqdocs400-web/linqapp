@@ -68,12 +68,12 @@ function RootComponent() {
     select: (state) => state.location.pathname,
   });
 
-  const isPrivacyPolicy = pathname === "/privacy-policy";
+  const isLegalPage = pathname === "/privacy-policy" || pathname === "/delete-account";
 
   return (
     <HelmetProvider>
       <ThemeProvider>
-        {isPrivacyPolicy ? (
+        {isLegalPage ? (
           <div className="min-h-screen bg-background">
             <Outlet />
           </div>
@@ -99,3 +99,4 @@ function RootComponent() {
     </HelmetProvider>
   );
 }
+
