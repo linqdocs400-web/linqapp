@@ -94,3 +94,4 @@ src/
 This project is licensed under the MIT License.
 
 # gotogetherrides
+Production deployments are managed through Vercel from the main branch.
