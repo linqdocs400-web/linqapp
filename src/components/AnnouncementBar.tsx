@@ -48,7 +48,7 @@ export function AnnouncementBar() {
           onClick={handleDismiss}
           className="-m-3 p-3 focus-visible:outline-offset-[-4px] text-primary-foreground/80 hover:text-primary-foreground transition-colors"
         >
-          <span className="sr-only">Dismiss</span>
+          <span className="sr-only">Dismiss</span> //comment
           <X aria-hidden="true" className="size-5" />
         </button>
       </div>
