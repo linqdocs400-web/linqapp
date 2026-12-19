@@ -117,7 +117,7 @@ function Home() {
 
 /* ----------------- shared ride form hook ----------------- */
 function useRideForm() {
-  const { user } = useAuth();
+  const { user, signInWithGoogle } = useAuth();
   const { profile } = useProfile();
   const { setLastQuery, lastQuery } = useStore();
   const { createPost } = useRidePosts({ limit: 50 });
@@ -208,6 +208,11 @@ function useRideForm() {
       return;
     }
     setLocationError("");
+    // If user is not signed in, prompt to log in with Google
+    if (!user) {
+      signInWithGoogle("/");
+      return;
+    }
     setConfirmOpen(true);
   }
 
